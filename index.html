@@ -1,1 +1,1033 @@
+<!DOCTYPE html>
+<html lang="es">
 
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para la mejor novia del mundo</title>
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+linear-gradient(#ffd1e3,#fff5fa);
+
+overflow:hidden;
+
+font-family:Georgia,serif;
+
+}
+
+
+
+/* corazones flotando */
+
+
+.corazon{
+
+position:absolute;
+
+color:#ff8fb8;
+
+font-size:25px;
+
+opacity:.65;
+
+animation:caer 10s linear infinite;
+
+}
+
+
+@keyframes caer{
+
+
+0%{
+
+transform:translateY(-100px);
+
+}
+
+
+100%{
+
+transform:translateY(110vh);
+
+}
+
+
+}
+
+
+
+
+/* hojas */
+
+
+.hoja{
+
+position:absolute;
+
+font-size:70px;
+
+opacity:.35;
+
+}
+
+
+.hoja1{
+
+top:20px;
+
+left:20px;
+
+}
+
+
+.hoja2{
+
+bottom:20px;
+
+right:20px;
+
+}
+
+
+
+.hoja3{
+
+top:40%;
+
+left:15px;
+
+}
+
+
+
+
+
+/* contenedor del libro */
+
+
+.contenedor{
+
+perspective:2000px;
+
+}
+
+
+
+
+
+.libro{
+
+
+width:850px;
+
+height:520px;
+
+position:relative;
+
+
+}
+
+
+
+/* portada */
+
+
+.portada{
+
+
+width:420px;
+
+height:520px;
+
+
+position:absolute;
+
+
+left:0;
+
+top:0;
+
+
+background:
+
+linear-gradient(
+135deg,
+#c94b83,
+#f5b4d0
+);
+
+
+border-radius:12px 0 0 12px;
+
+
+box-shadow:
+
+0 0 40px #c77b99;
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+
+z-index:10;
+
+
+transform-origin:left;
+
+
+transition:2s;
+
+
+}
+
+
+
+
+
+.portada.abierta{
+
+
+transform:rotateY(-180deg);
+
+
+}
+
+
+
+
+
+.titulo-portada{
+
+
+text-align:center;
+
+color:white;
+
+
+padding:30px;
+
+
+text-shadow:
+
+0 3px 8px #8d3157;
+
+
+}
+
+
+
+.titulo-portada h1{
+
+
+font-size:35px;
+
+
+}
+
+
+
+.dorado{
+
+
+font-size:50px;
+
+color:#ffe59a;
+
+
+}
+
+
+
+
+/* páginas */
+
+
+.pagina{
+
+
+width:420px;
+
+height:520px;
+
+
+position:absolute;
+
+
+left:420px;
+
+top:0;
+
+
+background:
+
+linear-gradient(
+#fffdf7,
+#f3e5cf
+);
+
+
+
+padding:40px;
+
+
+border-radius:0 12px 12px 0;
+
+
+
+box-shadow:
+
+inset 0 0 25px #d8c3a5;
+
+
+
+display:none;
+
+
+}
+
+
+
+
+
+.pagina.activa{
+
+
+display:block;
+
+
+animation:abrirHoja .8s;
+
+
+}
+
+
+
+
+@keyframes abrirHoja{
+
+
+from{
+
+
+transform:rotateY(-90deg);
+
+opacity:0;
+
+
+}
+
+
+to{
+
+
+transform:rotateY(0);
+
+opacity:1;
+
+
+}
+
+
+}
+
+
+
+
+h2{
+
+
+text-align:center;
+
+color:#c2185b;
+
+margin-bottom:25px;
+
+
+}
+
+
+
+p{
+
+
+text-align:center;
+
+color:#5c4148;
+
+font-size:18px;
+
+line-height:1.6;
+
+
+}
+
+
+
+
+/* botones */
+
+
+button{
+
+
+background:#d85c91;
+
+color:white;
+
+border:none;
+
+padding:14px 30px;
+
+border-radius:30px;
+
+font-size:16px;
+
+cursor:pointer;
+
+
+}
+
+
+button:hover{
+
+
+background:#b83b70;
+
+
+}
+
+
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<!-- decoraciones -->
+
+
+<div class="hoja hoja1">🍃</div>
+
+<div class="hoja hoja2">🌿</div>
+
+<div class="hoja hoja3">🍃</div>
+
+
+<div class="corazon" style="left:10%">❤</div>
+
+<div class="corazon" style="left:30%">❤</div>
+
+<div class="corazon" style="left:50%">❤</div>
+
+<div class="corazon" style="left:70%">❤</div>
+
+<div class="corazon" style="left:90%">❤</div>
+
+
+
+
+<div class="contenedor">
+
+
+<div class="libro">
+
+
+<!-- PORTADA -->
+
+<div class="portada" id="portada">
+
+
+<div class="titulo-portada">
+
+
+<div class="dorado">💗</div>
+
+
+<h1>
+Para la mejor novia del mundo
+</h1>
+
+
+<br>
+
+
+<p style="color:white">
+
+Feliz Día de la Novia
+
+<br><br>
+
+1 de agosto de 2026
+
+</p>
+
+
+<br>
+
+
+<button onclick="abrirLibro()">
+
+Abrir libro 💗
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- PAGINAS -->
+
+
+
+<div class="pagina activa">
+
+
+<h2>
+Antes de empezar...
+</h2>
+
+
+<p>
+
+
+Este no es un regalo caro.
+
+<br><br>
+
+No es el regalo más grande del mundo.
+
+<br><br>
+
+Pero sí es el que hice con más amor.
+
+<br><br>
+
+Porque cada palabra de este libro fue escrita pensando solamente en ti.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Todo comenzó...
+</h2>
+
+
+<p>
+
+
+Nos conocimos el año pasado.
+
+<br><br>
+
+Sin saberlo ese día conocería a la persona que cambiaría mi vida para siempre.
+
+<br><br>
+
+Nunca imaginé que alguien pudiera hacerme sentir tantas cosas solo con un mensaje.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Hubo momentos difíciles
+</h2>
+
+
+<p>
+
+
+Como toda historia la nuestra también tuvo momentos en los que el camino se hizo complicado.
+
+<br><br>
+
+Nos tocó estar separados.
+
+<br><br>
+
+Y aunque pasó el tiempo había algo que nunca cambió.
+
+<br><br>
+
+Lo mucho que seguía importándome tu felicidad.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+27 de marzo
+</h2>
+
+
+<p>
+
+
+Hay fechas que jamás voy a olvidar.
+
+<br><br>
+
+Y esta es una de ellas.
+
+<br><br>
+
+Porque ese día no solo volvimos.
+
+<br><br>
+
+Ese día volvió una parte de mí que sentía incompleta.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Desde entonces...
+</h2>
+
+
+<p>
+
+
+Abril.
+
+<br>
+
+Mayo.
+
+<br>
+
+Junio.
+
+<br>
+
+Julio.
+
+<br><br>
+
+Cuatro meses llenos de llamadas risas mensajes sueños y momentos que jamás quiero olvidar.
+
+<br><br>
+
+Han sido los meses más hermosos de mi vida.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Lo que más amo de ti
+</h2>
+
+
+<p>
+
+
+Tu forma de hacerme sonreír.
+
+<br><br>
+
+Tu cariño.
+
+<br><br>
+
+Tu manera de preocuparte por mí.
+
+<br><br>
+
+Tus ojitos.
+
+<br><br>
+
+Tu sonrisa.
+
+<br><br>
+
+Tu corazón.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Gracias
+</h2>
+
+
+<p>
+
+
+Gracias por quedarte.
+
+<br><br>
+
+Gracias por elegirme.
+
+<br><br>
+
+Gracias por confiar en mí.
+
+<br><br>
+
+Gracias por enseñarme que el amor también puede sentirse a miles de kilómetros.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Si pudiera pedir un deseo...
+</h2>
+
+
+<p>
+
+
+Pediría poder abrazarte.
+
+<br><br>
+
+Verte sonreír frente a mí.
+
+<br><br>
+
+Tomarte de la mano.
+
+<br><br>
+
+Y crear muchísimos recuerdos contigo.
+
+<br><br>
+
+Porque todavía nos quedan muchísimas páginas por escribir.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Feliz Día de la Novia
+</h2>
+
+
+<p>
+
+
+No importa cuántas personas existan en el mundo.
+
+<br><br>
+
+Yo volvería a elegirte.
+
+<br><br>
+
+Una.
+
+<br>
+
+Dos.
+
+<br>
+
+Mil veces.
+
+<br><br>
+
+Porque eres la mejor novia que la vida pudo regalarme.
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pagina">
+
+
+<h2>
+Para siempre
+</h2>
+
+
+<p>
+
+
+Si algún día vuelves a leer este libro...
+
+<br><br>
+
+Espero que recuerdes cómo me sentía mientras lo escribía.
+
+<br><br>
+
+Completamente enamorado de ti.
+
+<br><br>
+
+Gracias por convertirte en mi lugar seguro.
+
+<br><br>
+
+Gracias por hacerme feliz.
+
+<br><br>
+
+Y gracias por ser mi novia.
+
+<br><br>
+
+Feliz Día de la Novia mi bebecita hermosa.
+
+<br><br>
+
+Te amo con todo mi corazón ❤️
+
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+</div>
+
+
+
+
+<div class="controles">
+
+<button onclick="anterior()">
+⬅ Página anterior
+</button>
+
+
+<button onclick="siguiente()">
+Siguiente página ➡
+</button>
+
+</div>
+
+
+
+<script>
+
+
+let pagina = 0;
+
+
+let paginas = document.querySelectorAll(".pagina");
+
+
+let portada = document.getElementById("portada");
+
+
+
+function abrirLibro(){
+
+
+portada.classList.add("abierta");
+
+
+setTimeout(()=>{
+
+portada.style.display="none";
+
+},1800);
+
+
+}
+
+
+
+
+
+function siguiente(){
+
+
+if(pagina < paginas.length - 1){
+
+
+paginas[pagina].classList.remove("activa");
+
+
+pagina++;
+
+
+paginas[pagina].classList.add("activa");
+
+
+}
+
+
+
+}
+
+
+
+
+function anterior(){
+
+
+if(pagina > 0){
+
+
+paginas[pagina].classList.remove("activa");
+
+
+pagina--;
+
+
+paginas[pagina].classList.add("activa");
+
+
+}
+
+
+
+}
+
+
+
+</script>
+
+
+</body>
+
+</html>
