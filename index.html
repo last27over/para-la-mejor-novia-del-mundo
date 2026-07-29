@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para la mejor novia del mundo</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(#ffd6e7,#fff0f6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Georgia, serif;
+    overflow:hidden;
+}
+
+.corazon {
+    position:absolute;
+    color:#ff7eb3;
+    animation: caer 8s linear infinite;
+    font-size:25px;
+}
+
+@keyframes caer {
+    from {transform:translateY(-100px);}
+    to {transform:translateY(110vh);}
+}
+
+.libro {
+    width:380px;
+    height:520px;
+    background:#fff8ef;
+    border-radius:15px;
+    box-shadow:0 0 30px #d88aa8;
+    padding:30px;
+    text-align:center;
+    overflow:hidden;
+}
+
+.pagina {
+    display:none;
+    animation: aparecer 0.7s;
+}
+
+.activa {
+    display:block;
+}
+
+@keyframes aparecer {
+    from {opacity:0; transform:translateX(40px);}
+    to {opacity:1; transform:translateX(0);}
+}
+
+h1 {
+    color:#d63384;
+}
+
+h2 {
+    color:#c2185b;
+}
+
+p {
+    color:#5c3a42;
+    font-size:18px;
+    line-height:1.6;
+}
+
+button {
+    background:#ff8fb8;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    margin-top:20px;
+    cursor:pointer;
+    font-size:16px;
+}
+</style>
+
+</head>
+
+<body>
+
+
+<audio autoplay loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="corazon" style="left:10%">❤</div>
+<div class="corazon" style="left:30%">❤</div>
+<div class="corazon" style="left:50%">❤</div>
+<div class="corazon" style="left:70%">❤</div>
+<div class="corazon" style="left:90%">❤</div>
+
+
+<div class="libro">
+
+<div class="pagina activa">
+<h1>📖 Para la mejor novia del mundo</h1>
+<h2>Feliz Día de la Novia</h2>
+<p>1 de agosto de 2026</p>
+</div>
+
+
+<div class="pagina">
+<h2>Antes de empezar...</h2>
+<p>
+Este no es un regalo caro.<br><br>
+No es el regalo más grande del mundo.<br><br>
+Pero sí es el que hice con más amor.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>Todo comenzó...</h2>
+<p>
+Nos conocimos el año pasado.<br><br>
+Sin saberlo ese día conocería a la persona que cambiaría mi vida para siempre.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>27 de marzo</h2>
+<p>
+Hay fechas que jamás voy a olvidar.<br><br>
+Porque ese día no solo volvimos.<br><br>
+Ese día volvió una parte de mí.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>Desde entonces...</h2>
+<p>
+Abril.<br>
+Mayo.<br>
+Junio.<br>
+Julio.<br><br>
+
+Cuatro meses llenos de risas mensajes sueños y momentos hermosos.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>Lo que amo de ti</h2>
+<p>
+Tu forma de hacerme sonreír.<br><br>
+Tu cariño.<br>
+Tus ojitos.<br>
+Tu sonrisa.<br>
+Tu corazón.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>Gracias</h2>
+<p>
+Gracias por quedarte.<br><br>
+Gracias por elegirme.<br><br>
+Gracias por hacerme feliz.
+</p>
+</div>
+
+
+<div class="pagina">
+<h2>Para siempre</h2>
+<p>
+Volvería a elegirte una y mil veces.<br><br>
+
+Gracias por ser mi lugar seguro.<br><br>
+
+Te amo con todo mi corazón ❤️
+</p>
+</div>
+
+
+<button onclick="siguiente()">Siguiente página 💗</button>
+
+</div>
+
+
+
+<script>
+
+let pagina = 0;
+let paginas = document.querySelectorAll(".pagina");
+
+function siguiente(){
+
+paginas[pagina].classList.remove("activa");
+
+pagina++;
+
+if(pagina >= paginas.length){
+pagina = 0;
+}
+
+paginas[pagina].classList.add("activa");
+
+}
+
+</script>
+
+
+</body>
+</html>
