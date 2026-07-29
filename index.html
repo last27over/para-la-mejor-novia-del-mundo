@@ -1,215 +1,653 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Para la mejor novia del mundo</title>
 
 <style>
-body {
-    margin: 0;
-    height: 100vh;
-    background: linear-gradient(#ffd6e7,#fff0f6);
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-family: Georgia, serif;
-    overflow:hidden;
+
+*{
+box-sizing:border-box;
 }
 
-.corazon {
-    position:absolute;
-    color:#ff7eb3;
-    animation: caer 8s linear infinite;
-    font-size:25px;
+body{
+
+margin:0;
+height:100vh;
+
+background:linear-gradient(#ffd1e3,#fff5fa);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-family:Georgia,serif;
+
+overflow:hidden;
+
 }
 
-@keyframes caer {
-    from {transform:translateY(-100px);}
-    to {transform:translateY(110vh);}
+
+/* corazones cayendo */
+
+.corazon{
+
+position:absolute;
+
+color:#ff7aa8;
+
+font-size:25px;
+
+animation:caer 10s linear infinite;
+
+opacity:.7;
+
 }
 
-.libro {
-    width:380px;
-    height:520px;
-    background:#fff8ef;
-    border-radius:15px;
-    box-shadow:0 0 30px #d88aa8;
-    padding:30px;
-    text-align:center;
-    overflow:hidden;
+
+@keyframes caer{
+
+0%{
+transform:translateY(-100px) rotate(0deg);
 }
 
-.pagina {
-    display:none;
-    animation: aparecer 0.7s;
+100%{
+transform:translateY(110vh) rotate(360deg);
 }
 
-.activa {
-    display:block;
 }
 
-@keyframes aparecer {
-    from {opacity:0; transform:translateX(40px);}
-    to {opacity:1; transform:translateX(0);}
+
+/* hojas decorativas */
+
+.hoja{
+
+position:absolute;
+
+font-size:70px;
+
+opacity:.35;
+
 }
 
-h1 {
-    color:#d63384;
+
+.hoja1{
+
+top:20px;
+left:20px;
+
 }
 
-h2 {
-    color:#c2185b;
+
+.hoja2{
+
+bottom:20px;
+right:20px;
+
 }
 
-p {
-    color:#5c3a42;
-    font-size:18px;
-    line-height:1.6;
+
+.hoja3{
+
+top:45%;
+left:10px;
+
 }
 
-button {
-    background:#ff8fb8;
-    color:white;
-    border:none;
-    padding:12px 25px;
-    border-radius:30px;
-    margin-top:20px;
-    cursor:pointer;
-    font-size:16px;
+
+
+/* libro */
+
+.libro{
+
+width:420px;
+
+height:560px;
+
+background:linear-gradient(#fffaf1,#fff0dc);
+
+border-radius:20px;
+
+box-shadow:0 0 40px #d88aa8;
+
+padding:35px;
+
+text-align:center;
+
+position:relative;
+
 }
+
+
+
+/* paginas */
+
+.pagina{
+
+display:none;
+
+animation:entrada .8s;
+
+}
+
+
+.activa{
+
+display:block;
+
+}
+
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+
+transform:translateX(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+
+h1{
+
+color:#c2185b;
+
+font-size:32px;
+
+}
+
+
+h2{
+
+color:#d63384;
+
+}
+
+
+p{
+
+color:#5b3b45;
+
+font-size:18px;
+
+line-height:1.6;
+
+}
+
+
+
+/* botones */
+
+button{
+
+background:#ff82ad;
+
+color:white;
+
+border:none;
+
+padding:13px 25px;
+
+border-radius:30px;
+
+font-size:16px;
+
+margin-top:20px;
+
+cursor:pointer;
+
+box-shadow:0 5px 15px #e8a0b8;
+
+}
+
+
+button:hover{
+
+background:#e85d91;
+
+}
+
+
+.corona{
+
+font-size:45px;
+
+}
+
+
+
 </style>
 
 </head>
 
+
 <body>
 
 
-<audio autoplay loop>
-<source src="musica.mp3" type="audio/mpeg">
-</audio>
+
+<div class="hoja hoja1">🍃</div>
+
+<div class="hoja hoja2">🌿</div>
+
+<div class="hoja hoja3">🍃</div>
+
 
 
 <div class="corazon" style="left:10%">❤</div>
+
 <div class="corazon" style="left:30%">❤</div>
+
 <div class="corazon" style="left:50%">❤</div>
+
 <div class="corazon" style="left:70%">❤</div>
+
 <div class="corazon" style="left:90%">❤</div>
+
+
 
 
 <div class="libro">
 
+
+
 <div class="pagina activa">
-<h1>📖 Para la mejor novia del mundo</h1>
-<h2>Feliz Día de la Novia</h2>
-<p>1 de agosto de 2026</p>
+
+<div class="corona">💗</div>
+
+<h1>
+Para la mejor novia del mundo
+</h1>
+
+<h2>
+Feliz Día de la Novia
+</h2>
+
+<p>
+1 de agosto de 2026
+</p>
+
+<p>
+Para la niña que volvió a llenar mi vida de felicidad.
+</p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
 <h2>Antes de empezar...</h2>
+
 <p>
-Este no es un regalo caro.<br><br>
-No es el regalo más grande del mundo.<br><br>
+
+Este no es un regalo caro.
+
+<br><br>
+
+No es el regalo más grande del mundo.
+
+<br><br>
+
 Pero sí es el que hice con más amor.
+
+<br><br>
+
+Porque cada palabra fue escrita pensando solamente en ti.
+
 </p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
 <h2>Todo comenzó...</h2>
+
 <p>
-Nos conocimos el año pasado.<br><br>
+
+Nos conocimos el año pasado.
+
+<br><br>
+
 Sin saberlo ese día conocería a la persona que cambiaría mi vida para siempre.
+
+<br><br>
+
+Nunca imaginé que alguien pudiera hacerme sentir tantas cosas solo con un mensaje.
+
 </p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
+<h2>Hubo momentos difíciles</h2>
+
+<p>
+
+Como toda historia la nuestra también tuvo momentos complicados.
+
+<br><br>
+
+Nos tocó estar separados.
+
+<br><br>
+
+Pero algo nunca cambió.
+
+<br><br>
+
+Lo mucho que seguía importándome tu felicidad.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="pagina">
+
 <h2>27 de marzo</h2>
+
 <p>
-Hay fechas que jamás voy a olvidar.<br><br>
-Porque ese día no solo volvimos.<br><br>
-Ese día volvió una parte de mí.
+
+Hay fechas que jamás voy a olvidar.
+
+<br><br>
+
+Porque ese día no solo volvimos.
+
+<br><br>
+
+Ese día volvió una parte de mí que sentía incompleta.
+
 </p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
 <h2>Desde entonces...</h2>
-<p>
-Abril.<br>
-Mayo.<br>
-Junio.<br>
-Julio.<br><br>
 
-Cuatro meses llenos de risas mensajes sueños y momentos hermosos.
+<p>
+
+Abril.
+
+<br>
+
+Mayo.
+
+<br>
+
+Junio.
+
+<br>
+
+Julio.
+
+<br><br>
+
+Cuatro meses llenos de llamadas risas mensajes sueños y momentos que jamás quiero olvidar.
+
 </p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
 <h2>Lo que amo de ti</h2>
+
 <p>
-Tu forma de hacerme sonreír.<br><br>
-Tu cariño.<br>
-Tus ojitos.<br>
-Tu sonrisa.<br>
+
+Tu forma de hacerme sonreír.
+
+<br><br>
+
+Tu cariño.
+
+<br><br>
+
+Tus ojitos.
+
+<br><br>
+
+Tu sonrisa.
+
+<br><br>
+
 Tu corazón.
+
+<br><br>
+
+Esa forma única de hacerme sentir amado.
+
 </p>
+
 </div>
 
 
+
+
+
 <div class="pagina">
+
 <h2>Gracias</h2>
+
 <p>
-Gracias por quedarte.<br><br>
-Gracias por elegirme.<br><br>
+
+Gracias por quedarte.
+
+<br><br>
+
+Gracias por elegirme.
+
+<br><br>
+
+Gracias por confiar en mí.
+
+<br><br>
+
 Gracias por hacerme feliz.
+
 </p>
+
 </div>
 
 
-<div class="pagina">
-<h2>Para siempre</h2>
-<p>
-Volvería a elegirte una y mil veces.<br><br>
 
-Gracias por ser mi lugar seguro.<br><br>
+
+
+<div class="pagina">
+
+<h2>Si pudiera pedir un deseo...</h2>
+
+<p>
+
+Pediría poder abrazarte.
+
+<br><br>
+
+Verte sonreír frente a mí.
+
+<br><br>
+
+Tomarte de la mano.
+
+<br><br>
+
+Crear muchísimos recuerdos contigo.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="pagina">
+
+<h2>Feliz Día de la Novia</h2>
+
+<p>
+
+No importa cuántas personas existan en el mundo.
+
+<br><br>
+
+Yo volvería a elegirte.
+
+<br><br>
+
+Una.
+
+<br>
+
+Dos.
+
+<br>
+
+Mil veces.
+
+<br><br>
+
+Porque eres la mejor novia que la vida pudo regalarme.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="pagina">
+
+<h2>Para siempre</h2>
+
+<p>
+
+Si algún día vuelves a leer este libro...
+
+<br><br>
+
+Espero que recuerdes cómo me sentía mientras lo escribía.
+
+<br><br>
+
+Completamente enamorado de ti.
+
+<br><br>
+
+Gracias por convertirte en mi lugar seguro.
+
+<br><br>
+
+Gracias por hacerme feliz.
+
+<br><br>
+
+Y gracias por ser mi novia.
+
+<br><br>
+
+Feliz Día de la Novia mi bebecita hermosa.
+
+<br><br>
 
 Te amo con todo mi corazón ❤️
+
 </p>
+
+</div>
+
+
+
+
+<button onclick="siguiente()">
+
+Siguiente página 💗
+
+</button>
+
+
+
 </div>
 
 
-<button onclick="siguiente()">Siguiente página 💗</button>
-
-</div>
 
 
 
 <script>
 
+
 let pagina = 0;
+
+
 let paginas = document.querySelectorAll(".pagina");
+
+
 
 function siguiente(){
 
+
 paginas[pagina].classList.remove("activa");
+
 
 pagina++;
 
+
 if(pagina >= paginas.length){
+
 pagina = 0;
+
 }
+
 
 paginas[pagina].classList.add("activa");
 
+
 }
+
 
 </script>
 
 
+
 </body>
+
 </html>
